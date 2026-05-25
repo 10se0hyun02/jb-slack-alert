@@ -1,0 +1,19 @@
+-- ============================================================
+-- JB_Error_LastChecked
+-- 마지막 에러 체크 시각 저장 (중복 알림 방지)
+-- ============================================================
+-- Field        Type          PK   Required
+-- CheckKey     Text(50)      ✅   ✅
+-- LastCheckedDate  Date           ✅
+
+-- ============================================================
+-- JB_Error_Queue
+-- 감지된 에러 임시 저장소 (Slack 전송 후 초기화)
+-- ============================================================
+-- Field        Type          PK   Required
+-- JourneyName  Text(200)          ✅
+-- ActivityName Text(200)
+-- ContactKey   Text(50)
+-- ErrorType    Text(20)           ✅   HardError | SoftError | ScriptError | Unknown
+-- ErrorMessage Text(500)
+-- EventDate    Date
